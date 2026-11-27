@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar | Bela Glow</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="pagina-auth">
+
+  <main class="auth-caixa">
+    <div class="auth-topo">
+      <a class="logo" href="index.html">Bela Glow</a>
+      <h1>Que bom ver você de novo</h1>
+      <p>Entre para acompanhar seus agendamentos.</p>
+    </div>
+
+    <form class="formulario" action="#" method="post">
+      <div class="campo">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+      </div>
+
+      <div class="campo">
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" name="senha" placeholder="Sua senha" required>
+      </div>
+
+      <div class="campo-linha">
+        <label class="campo-check">
+          <input type="checkbox" name="lembrar"> Lembrar de mim
+        </label>
+        <a href="#" class="link-suave">Esqueci minha senha</a>
+      </div>
+
+      <button type="submit" class="btn btn-primario btn-grande">Entrar</button>
+    </form>
+
+    <p class="auth-rodape">Ainda não tem conta? <a href="cadastro.html">Cadastre-se</a></p>
+  </main>
+
+  <a href="index.html" class="voltar-inicio">
+    <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+    Voltar para a página inicial
+  </a>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastrar | Bela Glow</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="pagina-auth">
+
+  <main class="auth-caixa">
+    <div class="auth-topo">
+      <a class="logo" href="index.html">Bela Glow</a>
+      <h1>Crie sua conta</h1>
+      <p>Leva menos de um minuto para começar a agendar.</p>
+    </div>
+
+    <form class="formulario" action="#" method="post">
+      <div class="campo">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+      </div>
+
+      <div class="campo">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+      </div>
+
+      <div class="campo">
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" name="senha" placeholder="Crie uma senha" required>
+      </div>
+
+      <div class="campo">
+        <label for="confirmar-senha">Confirmar senha</label>
+        <input type="password" id="confirmar-senha" name="confirmar_senha" placeholder="Repita a senha" required>
+      </div>
+
+      <!-- Campo próprio do tema (Bela Glow) -->
+      <div class="campo">
+        <label for="servico">Serviço de interesse</label>
+        <select id="servico" name="servico" required>
+          <option value="" selected disabled>Escolha uma opção</option>
+          <option value="social">Maquiagem social</option>
+          <option value="noiva">Noivas e madrinhas</option>
+          <option value="formatura">Formaturas</option>
+          <option value="skin-prep">Skin prep</option>
+          <option value="sobrancelhas">Design de sobrancelhas</option>
+          <option value="aulas">Aulas de automaquiagem</option>
+        </select>
+      </div>
+
+      <label class="campo-check">
+        <input type="checkbox" name="termos" required>
+        <span>Li e aceito os <a href="#">termos de uso</a></span>
+      </label>
+
+      <button type="submit" class="btn btn-primario btn-grande">Criar conta</button>
+    </form>
+
+    <p class="auth-rodape">Já tem conta? <a href="login.html">Entrar</a></p>
+  </main>
+
+  <a href="index.html" class="voltar-inicio">
+    <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+    Voltar para a página inicial
+  </a>
+
+</body>
+</html>
